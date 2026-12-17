@@ -1,0 +1,4 @@
+# Game cache: user-supplied content, never commit
+old_scape/cache/
+.DS_Store
+xcuserdata/
